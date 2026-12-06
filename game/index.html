@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Gull Rock — a point and click game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0d0a1a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: min(1280px, 100vw); aspect-ratio: 16 / 9; position: relative; }
+  canvas { display: block; width: 100%; height: 100%; cursor: default; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -1.6em;
+    color: #8f86b8; font: 12px/1.4 Georgia, serif; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" tabindex="0"
+    aria-label="The Last Light of Gull Rock, a point and click adventure. Use Tab to move between hotspots, Enter to use them, 1 and 2 to pick inventory items, Escape to close dialogue."></canvas>
+  <div id="hint">Click what looks usable &middot; Tab moves between hotspots &middot; Enter uses &middot; 1 / 2 picks an inventory item &middot; Esc closes dialogue</div>
+</div>
+<script src="./game.js"></script>
+</body>
+</html>
